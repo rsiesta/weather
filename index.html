@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wimauma Weather</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e2937 100%);
+            color: #e2e8f0;
+            padding: 20px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        h1 {
+            font-size: 3.2rem;
+            color: #60a5fa;
+        }
+        
+        h2 {
+            font-size: 1.6rem;
+            color: #94a3b8;
+        }
+        
+        .images {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            max-width: 1700px;
+            margin: 0 auto;
+        }
+        
+        .image-box {
+            background: rgba(15, 23, 42, 0.95);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            flex: 1;
+            min-width: 500px;
+            max-width: 580px;
+        }
+        
+        .image-box:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 50px rgba(96, 165, 250, 0.4);
+        }
+        
+        .image-box img {
+            width: 100%;
+            height: auto;
+            max-height: 460px;
+            object-fit: contain;
+            display: block;
+            background: #0f172a;
+        }
+        
+        .label {
+            text-align: center;
+            padding: 18px;
+            background: #1e2937;
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #bae6fd;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #64748b;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Wimauma Weather</h1>
+        <h2>Current Weather Overview</h2>
+    </div>
+
+    <div class="images">
+        <!-- Radar -->
+        <div class="image-box">
+            <a href="https://www.wunderground.com/wundermap?lat=27.77&lon=-82.20&zoom=12&radar=1&wxstn=0&fronts=1" target="_blank">
+                <img src="https://www.myfoxhurricane.com/custom/omni/b_xm0.jpg" alt="Local Radar">
+            </a>
+            <div class="label">Local Radar</div>
+        </div>
+
+        <!-- 7 Day Forecast - No link -->
+        <div class="image-box">
+            <img src="https://media.raven.news/images/wx/bn9/WSI/Forecasts/lg_whats_ahead.jpg" alt="7 Day Forecast">
+            <div class="label">7-Day Forecast</div>
+        </div>
+
+        <!-- Tropical Outlook -->
+        <div class="image-box">
+            <a href="http://www.nhc.noaa.gov" target="_blank">
+                <img src="http://www.nhc.noaa.gov/xgtwo/two_atl_7d0.png" alt="Tropical Outlook">
+            </a>
+            <div class="label">Tropical Outlook</div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Weather information for Wimauma • Updated automatically</p>
+        <p style="margin-top: 10px;">
+            Radar: Weather Underground • Forecast: Bay News 9 • Tropical: National Hurricane Center
+        </p>
+    </footer>
+</body>
+</html>
